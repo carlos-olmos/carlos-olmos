@@ -5,4 +5,4 @@ I'm interested in energy system modelling, small modular reactors (SMRs) and how
 
 🔬 **Featured project:** [SIDNE-Model](https://github.com/carlos-olmos/SIDNE-Model), a PyPSA model comparing SMRs with gas CHP for industrial heat.
 
-📫 [LinkedIn](linkedin.com/in/carlos-olmos-alonso-a07182292)
+📫 [LinkedIn](https://www.linkedin.com/in/carlos-olmos-alonso-a07182292/)
